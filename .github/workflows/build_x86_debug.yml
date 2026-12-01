@@ -4,6 +4,8 @@ name: Build x86 debug APK (Android 6 tablets)
 # Release-Builds unterstuetzen x86 (32 Bit) in Flutter nicht, Debug (JIT) schon.
 on:
   workflow_dispatch:
+  push:
+    branches: [android6-x86]
 
 env:
   FLUTTER_VERSION: "3.24.5"
